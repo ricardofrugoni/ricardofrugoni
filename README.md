@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Ricardo Frugoni - Machine Learning and AI Engineer"/>
+<img src="./assets/sunset.svg" width="100%" alt="Ricardo Frugoni - Machine Learning and AI Engineer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Sans+Mono&weight=600&size=24&duration=2800&pause=800&color=FF6EC7&center=true&vCenter=true&width=760&lines=Training+language+models+from+scratch;Building+agents+that+actually+work;Shipping+models+with+MLOps;Studying+quantum+computing;Reading+physics+for+fun" alt="What I'm into"/>
 
@@ -25,46 +25,34 @@ and spend the rest of my curiosity on quantum computing and physics.
 
 <div align="center">
 
-<b>Languages</b>
+<b>Languages</b><br/><br/>
+<img height="64" src="https://skillicons.dev/icons?i=py,r,cpp,julia,postgres&theme=dark" alt="py,r,cpp,julia,postgres"/><br/>
 <br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=py,r,cpp,julia,postgres&theme=dark" alt="py,r,cpp,julia,postgres"/>
-<br/>
 
-<br/><br/><br/>
-
-<b>Machine learning &amp; AI</b>
-<br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="pytorch,tensorflow,sklearn,opencv"/>
-<br/>
+<b>Machine learning &amp; AI</b><br/><br/>
+<img height="64" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="pytorch,tensorflow,sklearn,opencv"/><br/>
 <img height="34" src="https://img.shields.io/badge/Hugging_Face-FFB000?style=for-the-badge&labelColor=FFB000&logo=huggingface&logoColor=white" alt="Hugging Face"/> <img height="34" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&labelColor=1C3C3C&logo=langchain&logoColor=white" alt="LangChain"/> <img height="34" src="https://img.shields.io/badge/OpenAI_API-10A37F?style=for-the-badge&labelColor=10A37F" alt="OpenAI API"/> <img height="34" src="https://img.shields.io/badge/XGBoost-1E6FD9?style=for-the-badge&labelColor=1E6FD9" alt="XGBoost"/> <img height="34" src="https://img.shields.io/badge/LightGBM-2E9E5B?style=for-the-badge&labelColor=2E9E5B" alt="LightGBM"/> <img height="34" src="https://img.shields.io/badge/YOLOv8-7B2FF7?style=for-the-badge&labelColor=7B2FF7" alt="YOLOv8"/> <img height="34" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&labelColor=150458&logo=pandas&logoColor=white" alt="pandas"/> <img height="34" src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&labelColor=4DABCF&logo=numpy&logoColor=white" alt="NumPy"/>
-<br/><br/><br/>
-
-<b>LLM infrastructure</b>
 <br/><br/>
 
-<br/>
+<b>LLM infrastructure</b><br/><br/>
 <img height="34" src="https://img.shields.io/badge/RAG-FF2E88?style=for-the-badge&labelColor=FF2E88" alt="RAG"/> <img height="34" src="https://img.shields.io/badge/AI_Agents-9B7BFF?style=for-the-badge&labelColor=9B7BFF" alt="AI Agents"/> <img height="34" src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&labelColor=336791&logo=postgresql&logoColor=white" alt="pgvector"/> <img height="34" src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&labelColor=FF6446" alt="ChromaDB"/> <img height="34" src="https://img.shields.io/badge/Pinecone-0B6B5D?style=for-the-badge&labelColor=0B6B5D" alt="Pinecone"/> <img height="34" src="https://img.shields.io/badge/LLMOps-FF8A3D?style=for-the-badge&labelColor=FF8A3D" alt="LLMOps"/>
-<br/><br/><br/>
-
-<b>Back-end &amp; MLOps</b>
 <br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=fastapi,flask,docker,githubactions,redis,rabbitmq,grafana,prometheus,linux,git&theme=dark" alt="fastapi,flask,docker,githubactions,redis,rabbitmq,grafana,prometheus,linux,git"/>
-<br/>
+
+<b>Back-end &amp; MLOps</b><br/><br/>
+<img height="64" src="https://skillicons.dev/icons?i=fastapi,flask,docker,githubactions,redis,rabbitmq,grafana,prometheus,linux,git&theme=dark" alt="fastapi,flask,docker,githubactions,redis,rabbitmq,grafana,prometheus,linux,git"/><br/>
 <img height="34" src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&labelColor=0194E2&logo=mlflow&logoColor=white" alt="MLflow"/> <img height="34" src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&labelColor=017CEE&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
-<br/><br/><br/>
-
-<b>Cloud &amp; data</b>
 <br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=aws,azure,gcp,mysql,mongodb&theme=dark" alt="aws,azure,gcp,mysql,mongodb"/>
-<br/>
+
+<b>Cloud &amp; data</b><br/><br/>
+<img height="64" src="https://skillicons.dev/icons?i=aws,azure,gcp,mysql,mongodb&theme=dark" alt="aws,azure,gcp,mysql,mongodb"/><br/>
 <img height="34" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&labelColor=CC2927" alt="SQL Server"/> <img height="34" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=F2C811" alt="Power BI"/>
-<br/><br/><br/>
+<br/><br/>
 
 </div>
 
 <img src="./assets/h-math.svg" width="100%" alt="The math I like"/>
 
-<img src="./assets/math.svg" width="100%" alt="Gradient descent, attention, the qubit, Schrödinger, Bayes and Euler, animated"/>
+<img src="./assets/equations.svg" width="100%" alt="Gradient descent, attention, the qubit, Schrödinger, Bayes and Euler, animated"/>
 
 <img src="./assets/h-shelf.svg" width="100%" alt="Reading shelf"/>
 
