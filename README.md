@@ -154,7 +154,7 @@ and spend the rest of my curiosity on quantum computing and physics.
 
 <img src="./assets/h-math.svg" width="100%" alt="The math I like"/>
 
-<img src="./assets/equations.svg" width="100%" alt="Gradient descent, attention, the qubit, Schrödinger, Bayes and Euler, animated"/>
+<img src="./assets/formulas.svg" width="100%" alt="Gradient descent, attention, the qubit, Schrödinger, Bayes and Euler, animated"/>
 
 <img src="./assets/h-shelf.svg" width="100%" alt="Reading shelf"/>
 
@@ -162,7 +162,7 @@ and spend the rest of my curiosity on quantum computing and physics.
 
 <img src="./assets/h-curious.svg" width="100%" alt="Off the clock"/>
 
-<img src="./assets/interests.svg" width="100%" alt="Mysteries and the paranormal, horror and worldbuilding, artificial intelligence, chess, how things really work"/>
+<img src="./assets/pastimes.svg" width="100%" alt="Mysteries and the paranormal, horror and worldbuilding, artificial intelligence, chess, how things really work"/>
 
 <p align="center"><i>The common thread: I like systems that hide their complexity inside,<br/>whether it's an LLM, a paranormal conspiracy plot or a sharp chess position.</i></p>
 
