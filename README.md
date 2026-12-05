@@ -36,27 +36,39 @@ I'm a mathematician who ended up teaching machines to learn. Most of my days go 
 
 Life, formally: a drift you plan for and a diffusion you don't.
 
-$$dX_t = \mu(X_t)\,dt + \sigma(X_t)\,dW_t$$
+```math
+dX_t = \mu(X_t)\,dt + \sigma(X_t)\,dW_t
+```
 
 Learning is optimization under noise.
 
-$$\theta_{t+1} = \theta_t - \eta\,\nabla_\theta\,\mathcal{L}(\theta_t;\,\xi_t), \qquad \xi_t \sim \mathcal{D}$$
+```math
+\theta_{t+1} = \theta_t - \eta\,\nabla_\theta\,\mathcal{L}(\theta_t;\,\xi_t), \qquad \xi_t \sim \mathcal{D}
+```
 
 Every model is a belief that gets updated.
 
-$$p(\theta \mid \mathcal{D}) = \frac{p(\mathcal{D} \mid \theta)\,p(\theta)}{\int p(\mathcal{D} \mid \theta')\,p(\theta')\,d\theta'}$$
+```math
+p(\theta \mid \mathcal{D}) = \frac{p(\mathcal{D} \mid \theta)\,p(\theta)}{\int p(\mathcal{D} \mid \theta')\,p(\theta')\,d\theta'}
+```
 
 Why your model fails on Monday: the error you can't train away.
 
-$$\mathbb{E}\big[(y - \hat f(x))^2\big] = \mathrm{Bias}\big[\hat f(x)\big]^2 + \mathrm{Var}\big[\hat f(x)\big] + \sigma^2$$
+```math
+\mathbb{E}\big[(y - \hat f(x))^2\big] = \mathrm{Bias}\big[\hat f(x)\big]^2 + \mathrm{Var}\big[\hat f(x)\big] + \sigma^2
+```
 
 The equation behind every LLM I build.
 
-$$\mathrm{Attention}(Q, K, V) = \mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
+```math
+\mathrm{Attention}(Q, K, V) = \mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V
+```
 
 And the one that is simply beautiful.
 
-$$e^{i\pi} + 1 = 0$$
+```math
+e^{i\pi} + 1 = 0
+```
 
 <details>
 <summary><b>Reading shelf</b> (the books and papers I keep coming back to)</summary>
@@ -83,21 +95,16 @@ $$e^{i\pi} + 1 = 0$$
 
 ```mermaid
 flowchart LR
-    D[(data)] --> F[features]
-    F --> T[train]
-    T --> E{evaluate}
-    E -- not yet --> F
-    E -- ship it --> R[registry<br/>MLflow]
-    R --> S[serve<br/>FastAPI + Docker]
-    S --> M[monitor<br/>Prometheus + Grafana]
-    M -- drift --> D
-    G[[ISO/IEC 42001<br/>governance]] -.-> T
-    G -.-> S
-    G -.-> M
+    subgraph gov ["governed end to end by ISO/IEC 42001"]
+        direction LR
+        D[(data)] --> F[features] --> T[train] --> E{evaluate}
+        E -- ship it --> R[registry<br/>MLflow] --> S[serve<br/>FastAPI + Docker] --> M[monitor<br/>Prometheus + Grafana]
+    end
+    E -. not yet .-> F
+    M -. drift .-> D
     classDef warm stroke:#ffb547,stroke-width:2px
-    classDef cool stroke:#7cc4ff,stroke-width:2px
     class E,M warm
-    class G cool
+    style gov fill:transparent,stroke:#7cc4ff,stroke-dasharray:4 4
 ```
 
 <br/>
