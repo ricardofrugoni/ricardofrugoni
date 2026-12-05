@@ -56,11 +56,11 @@ and spend the rest of my curiosity on quantum computing and physics.
 
 <img src="./assets/h-shelf.svg" width="100%" alt="Reading shelf"/>
 
-<img src="./assets/shelf.svg" width="100%" alt="Strang, Ross, Boyd and Vandenberghe, Øksendal, Hastie Tibshirani and Friedman, Bishop, Goodfellow Bengio and Courville, Vaswani et al., Lewis et al., Nielsen and Chuang"/>
+<img src="./assets/bookshelf.svg" width="100%" alt="Strang, Ross, Boyd and Vandenberghe, Øksendal, Hastie Tibshirani and Friedman, Bishop, Goodfellow Bengio and Courville, Vaswani et al., Lewis et al., Nielsen and Chuang"/>
 
 <img src="./assets/h-curious.svg" width="100%" alt="Off the clock"/>
 
-<img src="./assets/curiosities.svg" width="100%" alt="Mysteries and the paranormal, horror and worldbuilding, artificial intelligence, chess, how things really work"/>
+<img src="./assets/interests.svg" width="100%" alt="Mysteries and the paranormal, horror and worldbuilding, artificial intelligence, chess, how things really work"/>
 
 <p align="center"><i>The common thread: I like systems that hide their complexity inside,<br/>whether it's an LLM, a paranormal conspiracy plot or a sharp chess position.</i></p>
 
