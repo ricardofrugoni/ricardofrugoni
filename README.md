@@ -104,7 +104,6 @@ and spend the rest of my curiosity on quantum computing and physics.
 <img height="30" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img height="30" src="https://img.shields.io/badge/Flask-3B3B3B?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
 <img height="30" src="https://img.shields.io/badge/REST_APIs-FF2E88?style=for-the-badge" alt="REST APIs"/>
-<img height="30" src="https://img.shields.io/badge/Microservices-FF2E88?style=for-the-badge" alt="Microservices"/>
 <img height="30" src="https://img.shields.io/badge/DDD-FF2E88?style=for-the-badge" alt="DDD"/>
 <img height="30" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>
 </td>
@@ -125,7 +124,6 @@ and spend the rest of my curiosity on quantum computing and physics.
 <td align="right" width="190"><b>Cloud</b></td>
 <td>
 <img height="30" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"/>
-<img height="30" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure"/>
 <img height="30" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
 </td>
 </tr>
