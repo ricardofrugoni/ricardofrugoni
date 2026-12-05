@@ -26,27 +26,129 @@ and spend the rest of my curiosity on quantum computing and physics.
 <div align="center">
 
 <b>Languages</b><br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=py,r,cpp,julia,postgres&theme=dark" alt="py,r,cpp,julia,postgres"/><br/>
+<img height="64" src="https://skillicons.dev/icons?i=py,r,cpp,julia&theme=dark" alt="Python, R, C++, Julia"/>&nbsp;<img height="64" src="./assets/sql.svg" alt="SQL"/>
 <br/><br/>
 
-<b>Machine learning &amp; AI</b><br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="pytorch,tensorflow,sklearn,opencv"/><br/>
-<img height="34" src="https://img.shields.io/badge/Hugging_Face-FFB000?style=for-the-badge&labelColor=FFB000&logo=huggingface&logoColor=white" alt="Hugging Face"/> <img height="34" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&labelColor=1C3C3C&logo=langchain&logoColor=white" alt="LangChain"/> <img height="34" src="https://img.shields.io/badge/OpenAI_API-10A37F?style=for-the-badge&labelColor=10A37F" alt="OpenAI API"/> <img height="34" src="https://img.shields.io/badge/XGBoost-1E6FD9?style=for-the-badge&labelColor=1E6FD9" alt="XGBoost"/> <img height="34" src="https://img.shields.io/badge/LightGBM-2E9E5B?style=for-the-badge&labelColor=2E9E5B" alt="LightGBM"/> <img height="34" src="https://img.shields.io/badge/YOLOv8-7B2FF7?style=for-the-badge&labelColor=7B2FF7" alt="YOLOv8"/> <img height="34" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&labelColor=150458&logo=pandas&logoColor=white" alt="pandas"/> <img height="34" src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&labelColor=4DABCF&logo=numpy&logoColor=white" alt="NumPy"/>
-<br/><br/>
-
-<b>LLM infrastructure</b><br/><br/>
-<img height="34" src="https://img.shields.io/badge/RAG-FF2E88?style=for-the-badge&labelColor=FF2E88" alt="RAG"/> <img height="34" src="https://img.shields.io/badge/AI_Agents-9B7BFF?style=for-the-badge&labelColor=9B7BFF" alt="AI Agents"/> <img height="34" src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&labelColor=336791&logo=postgresql&logoColor=white" alt="pgvector"/> <img height="34" src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&labelColor=FF6446" alt="ChromaDB"/> <img height="34" src="https://img.shields.io/badge/Pinecone-0B6B5D?style=for-the-badge&labelColor=0B6B5D" alt="Pinecone"/> <img height="34" src="https://img.shields.io/badge/LLMOps-FF8A3D?style=for-the-badge&labelColor=FF8A3D" alt="LLMOps"/>
-<br/><br/>
-
-<b>Back-end &amp; MLOps</b><br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=fastapi,flask,docker,githubactions,redis,rabbitmq,grafana,prometheus,linux,git&theme=dark" alt="fastapi,flask,docker,githubactions,redis,rabbitmq,grafana,prometheus,linux,git"/><br/>
-<img height="34" src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&labelColor=0194E2&logo=mlflow&logoColor=white" alt="MLflow"/> <img height="34" src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&labelColor=017CEE&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
-<br/><br/>
-
-<b>Cloud &amp; data</b><br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=aws,azure,gcp,mysql,mongodb&theme=dark" alt="aws,azure,gcp,mysql,mongodb"/><br/>
-<img height="34" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&labelColor=CC2927" alt="SQL Server"/> <img height="34" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=F2C811" alt="Power BI"/>
-<br/><br/>
+<table>
+<tr>
+<td align="right" width="190"><b>Machine learning</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img height="30" src="https://img.shields.io/badge/XGBoost-1E6FD9?style=for-the-badge" alt="XGBoost"/>
+<img height="30" src="https://img.shields.io/badge/LightGBM-2E9E5B?style=for-the-badge" alt="LightGBM"/>
+<img height="30" src="https://img.shields.io/badge/tidymodels-2C3E50?style=for-the-badge" alt="tidymodels"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Deep learning</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img height="30" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+<img height="30" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+<img height="30" src="https://img.shields.io/badge/HF_Transformers-FFB000?style=for-the-badge&logo=huggingface&logoColor=white" alt="HF Transformers"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Computer vision</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img height="30" src="https://img.shields.io/badge/YOLOv8-7B2FF7?style=for-the-badge" alt="YOLOv8"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Generative AI</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/OpenAI_API-10A37F?style=for-the-badge" alt="OpenAI API"/>
+<img height="30" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img height="30" src="https://img.shields.io/badge/RAG-9B7BFF?style=for-the-badge" alt="RAG"/>
+<img height="30" src="https://img.shields.io/badge/AI_agents-9B7BFF?style=for-the-badge" alt="AI agents"/>
+<img height="30" src="https://img.shields.io/badge/Embeddings-9B7BFF?style=for-the-badge" alt="Embeddings"/>
+<img height="30" src="https://img.shields.io/badge/Prompt_engineering-9B7BFF?style=for-the-badge" alt="Prompt engineering"/>
+<img height="30" src="https://img.shields.io/badge/SLMs-9B7BFF?style=for-the-badge" alt="SLMs"/>
+<img height="30" src="https://img.shields.io/badge/LLMOps-9B7BFF?style=for-the-badge" alt="LLMOps"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Vector databases</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
+<img height="30" src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB"/>
+<img height="30" src="https://img.shields.io/badge/Pinecone-0B6B5D?style=for-the-badge" alt="Pinecone"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Databases</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img height="30" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img height="30" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server"/>
+<img height="30" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img height="30" src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Data engineering &amp; BI</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img height="30" src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img height="30" src="https://img.shields.io/badge/ETL-FFD166?style=for-the-badge" alt="ETL"/>
+<img height="30" src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+<img height="30" src="https://img.shields.io/badge/Data_warehouse-FFD166?style=for-the-badge" alt="Data warehouse"/>
+<img height="30" src="https://img.shields.io/badge/Power_BI-C9A100?style=for-the-badge" alt="Power BI"/>
+<img height="30" src="https://img.shields.io/badge/DAX-FFD166?style=for-the-badge" alt="DAX"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Back-end</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img height="30" src="https://img.shields.io/badge/Flask-3B3B3B?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img height="30" src="https://img.shields.io/badge/REST_APIs-FF2E88?style=for-the-badge" alt="REST APIs"/>
+<img height="30" src="https://img.shields.io/badge/Microservices-FF2E88?style=for-the-badge" alt="Microservices"/>
+<img height="30" src="https://img.shields.io/badge/DDD-FF2E88?style=for-the-badge" alt="DDD"/>
+<img height="30" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>MLOps &amp; observability</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+<img height="30" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img height="30" src="https://img.shields.io/badge/CI/CD-FF8A3D?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
+<img height="30" src="https://img.shields.io/badge/Model_deployment-FF8A3D?style=for-the-badge" alt="Model deployment"/>
+<img height="30" src="https://img.shields.io/badge/Model_monitoring-FF8A3D?style=for-the-badge" alt="Model monitoring"/>
+<img height="30" src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+<img height="30" src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Cloud</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"/>
+<img height="30" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure"/>
+<img height="30" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>Tools</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img height="30" src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
+<img height="30" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</td>
+</tr>
+<tr>
+<td align="right" width="190"><b>AI governance &amp; security</b></td>
+<td>
+<img height="30" src="https://img.shields.io/badge/ISO/IEC_42001-2DE2E6?style=for-the-badge" alt="ISO/IEC 42001"/>
+<img height="30" src="https://img.shields.io/badge/Responsible_AI-2DE2E6?style=for-the-badge" alt="Responsible AI"/>
+<img height="30" src="https://img.shields.io/badge/LGPD-2DE2E6?style=for-the-badge" alt="LGPD"/>
+<img height="30" src="https://img.shields.io/badge/AI_risk_management-2DE2E6?style=for-the-badge" alt="AI risk management"/>
+<img height="30" src="https://img.shields.io/badge/Information_security-2DE2E6?style=for-the-badge" alt="Information security"/>
+<img height="30" src="https://img.shields.io/badge/Pentest-2DE2E6?style=for-the-badge" alt="Pentest"/>
+</td>
+</tr>
+</table>
 
 </div>
 
