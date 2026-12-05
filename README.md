@@ -26,7 +26,7 @@ and spend the rest of my curiosity on quantum computing and physics.
 <div align="center">
 
 <b>Languages</b><br/><br/>
-<img height="64" src="https://skillicons.dev/icons?i=py,r,cpp,julia&theme=dark" alt="Python, R, C++, Julia"/>&nbsp;<img height="64" src="./assets/sql.svg" alt="SQL"/>
+<img height="64" src="https://skillicons.dev/icons?i=py,r,cpp,julia&theme=dark" alt="Python, R, C++, Julia"/>&nbsp;<img height="54" src="./assets/sql.svg" alt="SQL"/>
 <br/><br/>
 
 <table>
@@ -91,11 +91,11 @@ and spend the rest of my curiosity on quantum computing and physics.
 <td>
 <img height="30" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
 <img height="30" src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img height="30" src="https://img.shields.io/badge/ETL-FFD166?style=for-the-badge" alt="ETL"/>
+<img height="30" src="https://img.shields.io/badge/ETL-B7791F?style=for-the-badge" alt="ETL"/>
 <img height="30" src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
-<img height="30" src="https://img.shields.io/badge/Data_warehouse-FFD166?style=for-the-badge" alt="Data warehouse"/>
-<img height="30" src="https://img.shields.io/badge/Power_BI-C9A100?style=for-the-badge" alt="Power BI"/>
-<img height="30" src="https://img.shields.io/badge/DAX-FFD166?style=for-the-badge" alt="DAX"/>
+<img height="30" src="https://img.shields.io/badge/Data_warehouse-B7791F?style=for-the-badge" alt="Data warehouse"/>
+<img height="30" src="https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge" alt="Power BI"/>
+<img height="30" src="https://img.shields.io/badge/DAX-B7791F?style=for-the-badge" alt="DAX"/>
 </td>
 </tr>
 <tr>
@@ -140,12 +140,12 @@ and spend the rest of my curiosity on quantum computing and physics.
 <tr>
 <td align="right" width="190"><b>AI governance &amp; security</b></td>
 <td>
-<img height="30" src="https://img.shields.io/badge/ISO/IEC_42001-2DE2E6?style=for-the-badge" alt="ISO/IEC 42001"/>
-<img height="30" src="https://img.shields.io/badge/Responsible_AI-2DE2E6?style=for-the-badge" alt="Responsible AI"/>
-<img height="30" src="https://img.shields.io/badge/LGPD-2DE2E6?style=for-the-badge" alt="LGPD"/>
-<img height="30" src="https://img.shields.io/badge/AI_risk_management-2DE2E6?style=for-the-badge" alt="AI risk management"/>
-<img height="30" src="https://img.shields.io/badge/Information_security-2DE2E6?style=for-the-badge" alt="Information security"/>
-<img height="30" src="https://img.shields.io/badge/Pentest-2DE2E6?style=for-the-badge" alt="Pentest"/>
+<img height="30" src="https://img.shields.io/badge/ISO/IEC_42001-0E7C86?style=for-the-badge" alt="ISO/IEC 42001"/>
+<img height="30" src="https://img.shields.io/badge/Responsible_AI-0E7C86?style=for-the-badge" alt="Responsible AI"/>
+<img height="30" src="https://img.shields.io/badge/LGPD-0E7C86?style=for-the-badge" alt="LGPD"/>
+<img height="30" src="https://img.shields.io/badge/AI_risk_management-0E7C86?style=for-the-badge" alt="AI risk management"/>
+<img height="30" src="https://img.shields.io/badge/Information_security-0E7C86?style=for-the-badge" alt="Information security"/>
+<img height="30" src="https://img.shields.io/badge/Pentest-0E7C86?style=for-the-badge" alt="Pentest"/>
 </td>
 </tr>
 </table>
