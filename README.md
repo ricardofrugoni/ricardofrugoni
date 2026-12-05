@@ -1,235 +1,231 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=Ricardo%20Frugoni&fontSize=56&fontAlignY=32&animation=twinkling&fontColor=ffffff&desc=Machine%20Learning%20Engineer%20%C2%B7%20AI%20Engineer%20%C2%B7%20ISO%2FIEC%2042001%20Lead%20Auditor&descSize=17&descAlignY=55"/>
+<a href="https://github.com/ricardofrugoni"><img src="./assets/hero.svg" width="100%" alt="Ricardo Frugoni - Machine Learning and AI Engineer, mathematician"/></a>
 
-<a href="https://github.com/ricardofrugoni">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=LLMs+%C2%B7+RAG+%C2%B7+AI+Agents+in+production;Lead+scoring+%26+predictive+models;Computer+Vision+with+YOLOv8+%26+OpenCV;MLOps%3A+from+notebook+to+monitored+deploy;Responsible+AI+%C2%B7+ISO%2FIEC+42001+%C2%B7+LGPD" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/ricardofrugoni/"><img src="https://img.shields.io/badge/LinkedIn-ricardofrugoni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:ricardo@codex42.ai"><img src="https://img.shields.io/badge/Email-ricardo%40codex42.ai-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://codex42.ai"><img src="https://img.shields.io/badge/Website-codex42.ai-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://www.credly.com/users/ricardofrugoni/badges"><img src="https://img.shields.io/badge/Credly-Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
-
-<img src="https://img.shields.io/badge/📍_Rio_de_Janeiro,_Brazil-1f2937?style=flat-square" alt="Location"/>
-<img src="https://img.shields.io/badge/🗣️_PT_native_·_EN_C1_·_IT_basic-1f2937?style=flat-square" alt="Languages"/>
+<a href="https://www.linkedin.com/in/ricardofrugoni/"><img src="https://img.shields.io/badge/LinkedIn-0c0f14?style=for-the-badge&logo=linkedin&logoColor=7CC4FF" alt="LinkedIn"/></a>
+<a href="mailto:ricardo@codex42.ai"><img src="https://img.shields.io/badge/ricardo%40codex42.ai-0c0f14?style=for-the-badge" alt="ricardo@codex42.ai"/></a>
+<a href="https://codex42.ai"><img src="https://img.shields.io/badge/codex42.ai-0c0f14?style=for-the-badge&logo=googlechrome&logoColor=ECE6DA" alt="codex42.ai"/></a>
+<a href="https://www.credly.com/users/ricardofrugoni/badges"><img src="https://img.shields.io/badge/Credly-0c0f14?style=for-the-badge&logo=credly&logoColor=FF6B00" alt="Credly"/></a>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About me
+### about
 
-**Machine Learning Engineer and AI Engineer**, mathematician (UFF). I ship classification, predictive analytics, computer vision and generative AI (**LLMs, RAG and AI agents**) to production, from the architecture to the deploy and monitoring. I'm also an **ISO/IEC 42001 Lead Auditor**, so the systems I build come with governance, responsible AI and LGPD compliance designed in.
+I'm a mathematician who ended up teaching machines to learn. Most of my days go into taking models out of notebooks and into production: LLM agents with RAG, scoring and propensity models, computer vision, and the MLOps plumbing that keeps all of it observable and boring in the best way. I care about AI that is auditable, so I also work as an ISO/IEC 42001 Lead Auditor.
 
-```python
-class RicardoFrugoni:
-    role      = "Senior Machine Learning Engineer @ Faxa Marketing"
-    based_in  = "Rio de Janeiro, Brazil 🇧🇷"
-    math      = "B.Sc. Mathematics (UFF)"
+**What has my attention right now**
 
-    building  = ["In-house CRM", "Lead scoring & close-propensity models",
-                 "LLM agents with RAG + WhatsApp Business API", "MLOps platform"]
-    focus     = ["LLMs", "RAG", "AI Agents", "MLOps", "Computer Vision"]
-    governance = ["ISO/IEC 42001", "Responsible AI", "LGPD", "AI risk management"]
+- Small and large language models trained from scratch in PyTorch: tokenizers, Transformer blocks, pre-training, fine-tuning
+- Agents that actually work in production: retrieval, tool calling, memory, and honest evaluation (LLMOps)
+- MLOps: versioned data, reproducible training, monitored deploys, drift alarms
+- Computer vision outside the lab, where lighting is bad and cameras are worse
+- Responsible AI and governance: ISO/IEC 42001, LGPD, AI risk management
+- The math underneath: linear algebra, probability, optimization, and the complex numbers behind quantum computing
 
-    def learning(self):
-        return "Training SLMs/LLMs from scratch in PyTorch 🔥"
+<br/>
+
+<div align="center">
+  <img src="./assets/stochastic.svg" width="100%" alt="A vida é estocástica, o resto é hiperparâmetro."/>
+</div>
+
+<br/>
+
+### math i think with
+
+Life, formally: a drift you plan for and a diffusion you don't.
+
+$$dX_t = \mu(X_t)\,dt + \sigma(X_t)\,dW_t$$
+
+Learning is optimization under noise.
+
+$$\theta_{t+1} = \theta_t - \eta\,\nabla_\theta\,\mathcal{L}(\theta_t;\,\xi_t), \qquad \xi_t \sim \mathcal{D}$$
+
+Every model is a belief that gets updated.
+
+$$p(\theta \mid \mathcal{D}) = \frac{p(\mathcal{D} \mid \theta)\,p(\theta)}{\int p(\mathcal{D} \mid \theta')\,p(\theta')\,d\theta'}$$
+
+Why your model fails on Monday: the error you can't train away.
+
+$$\mathbb{E}\big[(y - \hat f(x))^2\big] = \mathrm{Bias}\big[\hat f(x)\big]^2 + \mathrm{Var}\big[\hat f(x)\big] + \sigma^2$$
+
+The equation behind every LLM I build.
+
+$$\mathrm{Attention}(Q, K, V) = \mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
+
+And the one that is simply beautiful.
+
+$$e^{i\pi} + 1 = 0$$
+
+<details>
+<summary><b>Reading shelf</b> (the books and papers I keep coming back to)</summary>
+<br/>
+
+| Topic | Reference |
+|---|---|
+| Linear algebra | Gilbert Strang, *Introduction to Linear Algebra* |
+| Probability | Sheldon Ross, *A First Course in Probability* |
+| Optimization | Stephen Boyd and Lieven Vandenberghe, *Convex Optimization* |
+| Stochastic calculus | Bernt Øksendal, *Stochastic Differential Equations* |
+| Statistical learning | Hastie, Tibshirani and Friedman, *The Elements of Statistical Learning* |
+| Probabilistic ML | Christopher Bishop, *Pattern Recognition and Machine Learning* |
+| Deep learning | Goodfellow, Bengio and Courville, *Deep Learning* |
+| Transformers | Vaswani et al., *Attention Is All You Need* (2017) |
+| Retrieval | Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks* (2020) |
+| Quantum | Nielsen and Chuang, *Quantum Computation and Quantum Information* |
+
+</details>
+
+<br/>
+
+### how a model gets to production
+
+```mermaid
+flowchart LR
+    D[(data)] --> F[features]
+    F --> T[train]
+    T --> E{evaluate}
+    E -- not yet --> F
+    E -- ship it --> R[registry<br/>MLflow]
+    R --> S[serve<br/>FastAPI + Docker]
+    S --> M[monitor<br/>Prometheus + Grafana]
+    M -- drift --> D
+    G[[ISO/IEC 42001<br/>governance]] -.-> T
+    G -.-> S
+    G -.-> M
+    classDef warm stroke:#ffb547,stroke-width:2px
+    classDef cool stroke:#7cc4ff,stroke-width:2px
+    class E,M warm
+    class G cool
 ```
 
-<div align="center">
-  <img src="https://github.com/ricardofrugoni/ricardofrugoni/raw/main/neural-network-animation.svg" width="760" alt="Neural Network Forward Propagation"/>
-</div>
-
-## 📈 Impact in production
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="260">
-      <h2>+18%</h2>
-      <sub>lead qualification accuracy with<br/>ML scoring integrated into CRMs</sub>
-    </td>
-    <td align="center" width="260">
-      <h2>−25%</h2>
-      <sub>workplace accidents with a computer<br/>vision PPE detection system</sub>
-    </td>
-    <td align="center" width="260">
-      <h2>End-to-end</h2>
-      <sub>AI & data platforms, from back-end<br/>to AWS infrastructure</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
-## 🧠 What I build
-
-| | Area | What it looks like |
-|:-:|---|---|
-| 🤖 | **Generative AI & Agents** | LLM agents with RAG, tool calling and memory, wired to CRMs, WhatsApp Business API and Slack; vector search with pgvector, ChromaDB and Pinecone; LLMOps for evaluation and monitoring |
-| 📊 | **Machine Learning** | Lead scoring, close propensity, churn and demand forecasting, time series; XGBoost, LightGBM, Scikit-learn and tidymodels |
-| 👁️ | **Computer Vision** | Real-time detection with YOLOv8, OpenCV, PyTorch and TensorFlow (PPE compliance, image analysis) |
-| ⚙️ | **MLOps & Back-end** | FastAPI microservices with DDD, Docker, CI/CD, MLflow, Airflow, Redis, RabbitMQ, Grafana and Prometheus |
-| 🛡️ | **AI Governance & Security** | ISO/IEC 42001 audits, responsible AI, LGPD, AI risk management, information security and pentest |
-
-## 🛠️ Tech stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,r,cpp,julia&theme=dark" alt="Languages"/>
 <br/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 
-**Machine Learning & Deep Learning**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ML and DL"/>
-<br/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
-<img src="https://img.shields.io/badge/XGBoost-1A5FB4?style=for-the-badge" alt="XGBoost"/>
-<img src="https://img.shields.io/badge/LightGBM-3FB950?style=for-the-badge" alt="LightGBM"/>
-<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logoColor=black" alt="YOLOv8"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-
-**Generative AI & LLMs**
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API"/>
-<img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge" alt="RAG"/>
-<img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge" alt="AI Agents"/>
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
-<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB"/>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone"/>
-
-**Back-end & APIs**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,git&theme=dark" alt="Back-end"/>
-
-**MLOps & Observability**
-
-<img src="https://skillicons.dev/icons?i=docker,githubactions,redis,rabbitmq,grafana,prometheus,linux&theme=dark" alt="MLOps"/>
-<br/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
-<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow"/>
-
-**Cloud & Data**
-
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,postgres,mysql,mongodb&theme=dark" alt="Cloud and Data"/>
-<br/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI"/>
-
-</div>
-
-## 💼 Experience
-
-| Period | Role | Company |
-|---|---|---|
-| 2026 → now | **Senior Machine Learning Engineer** · in-house CRM, lead scoring, LLM agents, MLOps | Faxa Marketing |
-| 2025 | **AI & Data Engineer** · RAG agent (OpenAI + pgvector), FastAPI back-end with DDD, AWS | Provion Seguros |
-| 2024 – 2025 | **AI / ML Engineer** · LLM chatbots, private LLMs under LGPD, computer vision | F4 Soluções |
-| 2023 – 2025 | **Senior Data Analyst → BI Supervisor** · PPE detection (−25% accidents), ETL with Airflow, ERP integrations | Global Service |
-| 2019 – 2022 | **Data Management Lead** · data-driven sales, C++ automation with AES | Defenda-se |
-| 2008 – 2016 | **Officer (1st Lieutenant)** · security & surveillance, pentest, Linux servers, SIEM | Brazilian Army |
-
-## 🚀 Featured projects
+### stack
 
 <div align="center">
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ricardofrugoni/safeguard-ppe.ai">🦺 safeguard-ppe.ai</a></h4>
-      Real-time PPE compliance detection for industrial sites with YOLOv8.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square" alt="YOLOv8"/>
-      <img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=flat-square" alt="CV"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ricardofrugoni/predicao-seguranca-rio">🗺️ predicao-seguranca-rio</a></h4>
-      Crime forecasting for Rio de Janeiro: 8 models (SARIMA, Prophet, XGBoost, LSTM, ensemble) with choropleth maps.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Time_Series-7C3AED?style=flat-square" alt="Time Series"/>
-      <img src="https://img.shields.io/badge/XGBoost-1A5FB4?style=flat-square" alt="XGBoost"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ricardofrugoni/PlantHealth.ai">🌱 PlantHealth.ai</a></h4>
-      Plant disease detection across 16 classes with transfer learning (MobileNetV2) and a Gradio UI.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-      <img src="https://img.shields.io/badge/Transfer_Learning-0EA5E9?style=flat-square" alt="Transfer Learning"/>
-      <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ricardofrugoni/complex-numbers-for-quantum">⚛️ complex-numbers-for-quantum</a></h4>
-      Complex numbers for quantum computing: geometric intuition, notebooks, visualizations and exercises.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Math-1f2937?style=flat-square" alt="Math"/>
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-    </td>
-  </tr>
-</table>
-</div>
 
-> 🔬 **Also working on:** SLMs and LLMs from scratch in PyTorch (tokenization, Transformer architecture, pre-training and fine-tuning) and my own AI agents with RAG, tool calling, memory and LLMOps.
-
-## 🎓 Certifications
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="200">
-      <img src="https://github.com/ricardofrugoni/ricardofrugoni/raw/main/badges/iso-iec-42001-lead-auditor.png" width="140" alt="ISO/IEC 42001 Lead Auditor"/>
-      <br/><b>ISO/IEC 42001</b><br/><sub>Lead Auditor</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://github.com/ricardofrugoni/ricardofrugoni/raw/main/badges/ibm-ai-engineering-professional-certificate-v3.png" width="140" alt="IBM AI Engineering"/>
-      <br/><b>IBM AI Engineering</b><br/><sub>Professional Certificate</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://github.com/ricardofrugoni/ricardofrugoni/raw/main/badges/ibm-machine-learning-specialist-advanced.png" width="140" alt="IBM ML Specialist"/>
-      <br/><b>IBM ML Specialist</b><br/><sub>Advanced</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://github.com/ricardofrugoni/ricardofrugoni/raw/main/badges/ibm-data-science-professional-certificate-v3%20(2).png" width="140" alt="IBM Data Science"/>
-      <br/><b>IBM Data Science</b><br/><sub>Professional Certificate</sub>
-    </td>
-  </tr>
-</table>
-
-<img src="https://img.shields.io/badge/AWS-ML_Specialty-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS ML Specialty"/>
-<img src="https://img.shields.io/badge/AWS-ML_Engineer_Associate-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS MLE Associate"/>
-<img src="https://img.shields.io/badge/Google_Cloud-Professional_ML_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP PMLE"/>
-<img src="https://img.shields.io/badge/Google_Cloud-Generative_AI_Leader-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP Gen AI Leader"/>
-<img src="https://img.shields.io/badge/IBM-AI_Developer-052FAD?style=for-the-badge" alt="IBM AI Developer"/>
-<img src="https://img.shields.io/badge/IBM-GenAI_Engineering_(PyTorch,_LangChain,_HF)-052FAD?style=for-the-badge" alt="IBM GenAI Engineering"/>
-<img src="https://img.shields.io/badge/DeepLearning.AI_%2F_Stanford-ML_Specialization-8C1515?style=for-the-badge" alt="ML Specialization"/>
-<img src="https://img.shields.io/badge/Harvard-CS50_AI_with_Python-A51C30?style=for-the-badge" alt="CS50 AI"/>
-
+<b><sub>LANGUAGES</sub></b><br/>
+<img src="https://img.shields.io/badge/Python-0c0f14?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+<img src="https://img.shields.io/badge/R-0c0f14?style=for-the-badge&logo=r&logoColor=276DC3" alt="R"/>
+<img src="https://img.shields.io/badge/C%2B%2B-0c0f14?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"/>
+<img src="https://img.shields.io/badge/Julia-0c0f14?style=for-the-badge&logo=julia&logoColor=9558B2" alt="Julia"/>
+<img src="https://img.shields.io/badge/SQL-0c0f14?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL"/>
 <br/><br/>
 
-<a href="https://www.credly.com/users/ricardofrugoni/badges"><img src="https://img.shields.io/badge/View_all_certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View all"/></a>
+<b><sub>MACHINE LEARNING</sub></b><br/>
+<img src="https://img.shields.io/badge/PyTorch-0c0f14?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-0c0f14?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/Keras-0c0f14?style=for-the-badge&logo=keras&logoColor=D00000" alt="Keras"/>
+<img src="https://img.shields.io/badge/scikit--learn-0c0f14?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/XGBoost-0c0f14?style=for-the-badge" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/LightGBM-0c0f14?style=for-the-badge" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/tidymodels-0c0f14?style=for-the-badge" alt="tidymodels"/>
+<img src="https://img.shields.io/badge/OpenCV-0c0f14?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/YOLOv8-0c0f14?style=for-the-badge" alt="YOLOv8"/>
+<img src="https://img.shields.io/badge/pandas-0c0f14?style=for-the-badge&logo=pandas&logoColor=E70488" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-0c0f14?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy"/>
+<br/><br/>
+
+<b><sub>LLMS, RAG AND AGENTS</sub></b><br/>
+<img src="https://img.shields.io/badge/Hugging_Face-0c0f14?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/LangChain-0c0f14?style=for-the-badge&logo=langchain&logoColor=ECE6DA" alt="LangChain"/>
+<img src="https://img.shields.io/badge/OpenAI_API-0c0f14?style=for-the-badge" alt="OpenAI API"/>
+<img src="https://img.shields.io/badge/pgvector-0c0f14?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="pgvector"/>
+<img src="https://img.shields.io/badge/ChromaDB-0c0f14?style=for-the-badge" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/Pinecone-0c0f14?style=for-the-badge" alt="Pinecone"/>
+<img src="https://img.shields.io/badge/embeddings-0c0f14?style=for-the-badge" alt="embeddings"/>
+<img src="https://img.shields.io/badge/LLMOps-0c0f14?style=for-the-badge" alt="LLMOps"/>
+<br/><br/>
+
+<b><sub>BACK-END AND MLOPS</sub></b><br/>
+<img src="https://img.shields.io/badge/FastAPI-0c0f14?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Flask-0c0f14?style=for-the-badge&logo=flask&logoColor=ECE6DA" alt="Flask"/>
+<img src="https://img.shields.io/badge/Docker-0c0f14?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-0c0f14?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/MLflow-0c0f14?style=for-the-badge&logo=mlflow&logoColor=0194E2" alt="MLflow"/>
+<img src="https://img.shields.io/badge/Airflow-0c0f14?style=for-the-badge&logo=apacheairflow&logoColor=017CEE" alt="Airflow"/>
+<img src="https://img.shields.io/badge/Redis-0c0f14?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis"/>
+<img src="https://img.shields.io/badge/RabbitMQ-0c0f14?style=for-the-badge&logo=rabbitmq&logoColor=FF6600" alt="RabbitMQ"/>
+<img src="https://img.shields.io/badge/Prometheus-0c0f14?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus"/>
+<img src="https://img.shields.io/badge/Grafana-0c0f14?style=for-the-badge&logo=grafana&logoColor=F46800" alt="Grafana"/>
+<img src="https://img.shields.io/badge/Linux-0c0f14?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
+<img src="https://img.shields.io/badge/Git-0c0f14?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+<br/><br/>
+
+<b><sub>CLOUD AND DATA</sub></b><br/>
+<img src="https://img.shields.io/badge/AWS-0c0f14?style=for-the-badge" alt="AWS"/>
+<img src="https://img.shields.io/badge/Azure-0c0f14?style=for-the-badge" alt="Azure"/>
+<img src="https://img.shields.io/badge/Google_Cloud-0c0f14?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0c0f14?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-0c0f14?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MongoDB-0c0f14?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/SQL_Server-0c0f14?style=for-the-badge" alt="SQL Server"/>
+<img src="https://img.shields.io/badge/Power_BI-0c0f14?style=for-the-badge" alt="Power BI"/>
+<br/><br/>
 
 </div>
 
-## 📚 Education
+### selected work
 
-- 🎓 **B.Sc. in Artificial Intelligence** · FIAP · *in progress, 2027*
-- 🎓 **Applied Artificial Intelligence (Technologist)** · PUC-PR · *2026*
-- 🎓 **MBA in Project Management with AI** · Ibmec · *2025*
-- 🎓 **B.Sc. in Mathematics** · Universidade Federal Fluminense (UFF) · *2012*
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ricardofrugoni/safeguard-ppe.ai"><b>safeguard-ppe.ai</b></a><br/>
+      <sub>Real-time detection of personal protective equipment on industrial sites with YOLOv8.</sub><br/><br/>
+      <code>YOLOv8</code> <code>computer vision</code> <code>Python</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ricardofrugoni/predicao-seguranca-rio"><b>predicao-seguranca-rio</b></a><br/>
+      <sub>Crime forecasting for Rio de Janeiro: SARIMA, Prophet, XGBoost, LSTM and an ensemble, with choropleth maps.</sub><br/><br/>
+      <code>time series</code> <code>XGBoost</code> <code>Streamlit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ricardofrugoni/PlantHealth.ai"><b>PlantHealth.ai</b></a><br/>
+      <sub>Plant disease detection across 16 classes with transfer learning on MobileNetV2 and a Gradio interface.</sub><br/><br/>
+      <code>TensorFlow</code> <code>transfer learning</code> <code>Gradio</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ricardofrugoni/complex-numbers-for-quantum"><b>complex-numbers-for-quantum</b></a><br/>
+      <sub>Complex numbers for quantum computing, built from geometric intuition, with notebooks, plots and exercises.</sub><br/><br/>
+      <code>math</code> <code>quantum</code> <code>Jupyter</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### activity
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=ricardofrugoni&background=0C0F14&border=30363D&stroke=30363D&ring=FFB547&fire=FFB547&currStreakNum=ECE6DA&sideNums=ECE6DA&currStreakLabel=FFB547&sideLabels=8B8F98&dates=5B616B&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" width="100%"/>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=ricardofrugoni&color=0c0f14&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=110&section=footer"/>
+<details>
+<summary><b>Certifications</b></summary>
+<br/>
 
+- ISO/IEC 42001 Lead Auditor, AI Management Systems
+- AWS Certified Machine Learning, Specialty
+- AWS Certified Machine Learning Engineer, Associate
+- Google Cloud Professional Machine Learning Engineer
+- Google Cloud Generative AI Leader
+- IBM AI Developer
+- IBM Generative AI Engineering with PyTorch, LangChain and Hugging Face
+- DeepLearning.AI and Stanford, Machine Learning Specialization
+- Harvard CS50 AI with Python
+
+<a href="https://www.credly.com/users/ricardofrugoni/badges">See them all on Credly</a>
+
+</details>
+
+<br/>
+
+<div align="center">
+<sub><code>random.seed(42)</code>, the rest is up to the gradient.</sub>
 </div>
