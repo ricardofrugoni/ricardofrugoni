@@ -156,7 +156,23 @@ and spend the rest of my curiosity on quantum computing and physics.
 
 <img src="./assets/h-shelf.svg" width="100%" alt="Reading shelf"/>
 
-<img src="./assets/bookshelf.svg" width="100%" alt="Strang, Ross, Boyd and Vandenberghe, Øksendal, Hastie Tibshirani and Friedman, Bishop, Goodfellow Bengio and Courville, Vaswani et al., Lewis et al., Nielsen and Chuang"/>
+<p align="center">
+<a href="https://math.mit.edu/~gs/linearalgebra/" title="Strang, Introduction to Linear Algebra"><img src="./assets/book-01.svg" width="18.5%" alt="Strang, Introduction to Linear Algebra"/></a>
+<a href="https://www.pearson.com/en-us/subject-catalog/p/first-course-in-probability-a/P200000006334" title="Ross, A First Course in Probability"><img src="./assets/book-02.svg" width="18.5%" alt="Ross, A First Course in Probability"/></a>
+<a href="https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf" title="Boyd and Vandenberghe, Convex Optimization (PDF)"><img src="./assets/book-03.svg" width="18.5%" alt="Boyd and Vandenberghe, Convex Optimization (PDF)"/></a>
+<a href="https://link.springer.com/book/10.1007/978-3-642-14394-6" title="Øksendal, Stochastic Differential Equations"><img src="./assets/book-04.svg" width="18.5%" alt="Øksendal, Stochastic Differential Equations"/></a>
+<a href="https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12_toc.pdf.download.html" title="Hastie, Tibshirani and Friedman, The Elements of Statistical Learning (PDF)"><img src="./assets/book-05.svg" width="18.5%" alt="Hastie, Tibshirani and Friedman, The Elements of Statistical Learning (PDF)"/></a>
+</p>
+
+<p align="center">
+<a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf" title="Bishop, Pattern Recognition and Machine Learning (PDF)"><img src="./assets/book-06.svg" width="18.5%" alt="Bishop, Pattern Recognition and Machine Learning (PDF)"/></a>
+<a href="https://www.deeplearningbook.org/" title="Goodfellow, Bengio and Courville, Deep Learning"><img src="./assets/book-07.svg" width="18.5%" alt="Goodfellow, Bengio and Courville, Deep Learning"/></a>
+<a href="https://arxiv.org/pdf/1706.03762" title="Vaswani et al., Attention Is All You Need (PDF)"><img src="./assets/book-08.svg" width="18.5%" alt="Vaswani et al., Attention Is All You Need (PDF)"/></a>
+<a href="https://arxiv.org/pdf/2005.11401" title="Lewis et al., Retrieval-Augmented Generation (PDF)"><img src="./assets/book-09.svg" width="18.5%" alt="Lewis et al., Retrieval-Augmented Generation (PDF)"/></a>
+<a href="https://www.cambridge.org/highereducation/books/quantum-computation-and-quantum-information/01E10196D0A682A6AEFFEA52D53BE9AE" title="Nielsen and Chuang, Quantum Computation and Quantum Information"><img src="./assets/book-10.svg" width="18.5%" alt="Nielsen and Chuang, Quantum Computation and Quantum Information"/></a>
+</p>
+
+<p align="center"><sub>Click a cover to open the book or paper.</sub></p>
 
 <img src="./assets/h-curious.svg" width="100%" alt="Off the clock"/>
 
