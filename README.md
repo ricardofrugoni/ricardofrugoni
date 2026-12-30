@@ -145,7 +145,6 @@ Tools I ship with.
 <img height="28" src="./assets/stack/lgpd.svg" alt="LGPD"/>
 <img height="28" src="./assets/stack/ai-risk-management.svg" alt="AI risk management"/>
 <img height="28" src="./assets/stack/information-security.svg" alt="Information security"/>
-<img height="28" src="./assets/stack/pentest.svg" alt="Pentest"/>
 </p>
 
 ## The math I like
