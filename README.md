@@ -115,6 +115,7 @@ Tools I ship with.
 <p>
 <img height="28" src="./assets/stack/mlflow.svg" alt="MLflow"/>
 <img height="28" src="./assets/stack/docker.svg" alt="Docker"/>
+<img height="28" src="./assets/stack/kubernetes.svg" alt="Kubernetes"/>
 <img height="28" src="./assets/stack/ci-cd.svg" alt="CI/CD"/>
 <img height="28" src="./assets/stack/model-deployment.svg" alt="Model deployment"/>
 <img height="28" src="./assets/stack/model-monitoring.svg" alt="Model monitoring"/>
