@@ -39,6 +39,14 @@ Tools I ship with.
 <img height="28" src="./assets/stack/xgboost.svg" alt="XGBoost"/>
 <img height="28" src="./assets/stack/lightgbm.svg" alt="LightGBM"/>
 <img height="28" src="./assets/stack/tidymodels.svg" alt="tidymodels"/>
+<img height="28" src="./assets/stack/scipy.svg" alt="SciPy"/>
+<img height="28" src="./assets/stack/statsmodels.svg" alt="statsmodels"/>
+<img height="28" src="./assets/stack/optuna.svg" alt="Optuna"/>
+<img height="28" src="./assets/stack/regression.svg" alt="Regression"/>
+<img height="28" src="./assets/stack/classification.svg" alt="Classification"/>
+<img height="28" src="./assets/stack/clustering.svg" alt="Clustering"/>
+<img height="28" src="./assets/stack/dimensionality-reduction.svg" alt="Dimensionality reduction"/>
+<img height="28" src="./assets/stack/time-series.svg" alt="Time series"/>
 </p>
 
 **Deep learning**
@@ -60,12 +68,13 @@ Tools I ship with.
 **Generative AI**
 
 <p>
-<img height="28" src="./assets/stack/openai-api.svg" alt="OpenAI API"/>
 <img height="28" src="./assets/stack/langchain.svg" alt="LangChain"/>
+<img height="28" src="./assets/stack/langgraph.svg" alt="LangGraph"/>
 <img height="28" src="./assets/stack/rag.svg" alt="RAG"/>
 <img height="28" src="./assets/stack/ai-agents.svg" alt="AI agents"/>
 <img height="28" src="./assets/stack/embeddings.svg" alt="Embeddings"/>
 <img height="28" src="./assets/stack/prompt-engineering.svg" alt="Prompt engineering"/>
+<img height="28" src="./assets/stack/fine-tuning.svg" alt="Fine-tuning"/>
 <img height="28" src="./assets/stack/slms.svg" alt="SLMs"/>
 <img height="28" src="./assets/stack/llmops.svg" alt="LLMOps"/>
 </p>
